@@ -1,6 +1,6 @@
 ---
 name: receipts-evidence
-description: "Proof and verification for AI-built work: fabricated claims, test results, build numbers, links, identifiers, status honesty. Load with the receipts core whenever work is claimed done, tested, shipped, or reported from another agent."
+description: "Proof and verification for AI-built work: fabricated claims, test results, build numbers, links, identifiers, status honesty. Load with the receipts core whenever work is claimed done, tested, shipped, or reported from another agent, including phrases like \"tes lolos\", \"CI hijau\", \"sudah tayang\", \"sudah dikirim\", or a handoff/tracker from another AI."
 allowed-tools: Read, Glob, Grep
 ---
 
@@ -8,8 +8,10 @@ allowed-tools: Read, Glob, Grep
 
 > Receipts, Please: bukti dan verifikasi.
 
-Bagian dari sistem Receipts, Please. Baca bersama `receipts.md` (core):
-core memegang aturannya (RP-01 sampai RP-28) dan tes "Buktinya Mana?";
+Bagian dari sistem Receipts, Please. Baca bersama aturan inti
+(`receipts.md` di root repo; kalau skill terpasang tanpa repo,
+pakai `references/rules.md` di skill `receipts`):
+core memegang aturannya (RP-01 sampai RP-56) dan tes "Buktinya Mana?";
 skill ini memegang kedalaman soal bukti. Muat setiap kali ada
 klaim selesai, hasil tes, build, link, angka, atau laporan
 agent lain yang mau diteruskan ke manusia.
@@ -107,6 +109,26 @@ Setiap pola: **Tanda** (yang terlihat), **Kenapa berbahaya**,
 - **Cek:** screenshot kecil/sedang/besar plus kosong/loading/error
   sebelum klaim selesai (RP-12).
 
+### Tes dilemahkan biar hijau
+
+- **Tanda:** assertion diubah/dihapus, kasus tes hilang, error
+  ditelan, lalu hasilnya "semua lolos".
+- **Kenapa berbahaya:** hijau hasil negosiasi dengan tesnya
+  sendiri menyembunyikan bug yang justru mau ditangkap.
+- **Cek:** bandingkan tes sebelum dan sesudah perubahan; tes
+  yang berubah bersamaan dengan fix-nya wajib dijelaskan alasan
+  teknisnya (RP-53, RP-54).
+
+### Build jadi bukti segalanya
+
+- **Tanda:** "build berhasil" dilaporkan seolah tes lolos dan
+  UI sudah dicoba, atau skor kualitas numerik tanpa rubrik.
+- **Kenapa berbahaya:** tiga klaim berbeda dibulatkan jadi satu
+  rasa aman.
+- **Cek:** pisahkan klaimnya: build apa, tes apa yang jalan,
+  UI mana yang diklik; status gate sebagian disebut sebagian
+  (RP-56).
+
 ## Prosedur verifikasi klaim
 
 Jalankan urutan ini sebelum meneruskan klaim apa pun ke manusia:
@@ -130,7 +152,9 @@ Jalankan urutan ini sebelum meneruskan klaim apa pun ke manusia:
 - [ ] Laporan pihak lain sudah dicek ke state nyata (RP-10)
 - [ ] Status sesuai kenyataan, tidak naik sendiri (RP-15)
 - [ ] Yang belum dites/dicek disebut namanya (RP-03)
+- [ ] Tes tidak dilemahkan biar hijau, regresi area terkait dicek (RP-53, RP-54)
 
 Routing: bukti soal file dan backup lanjut ke `receipts-files`;
-cara menuliskan hasil verifikasi ini ke manusia ada di
-`receipts-report`. Tes terakhirnya tetap "Buktinya Mana?" di core.
+menjalankan tesnya lewat `receipts-testing`; handoff multi-agent
+lewat `receipts-orchestration`; cara menuliskan hasil verifikasi
+ini ke manusia ada di `receipts-report`. Tes terakhirnya tetap "Buktinya Mana?" di core.

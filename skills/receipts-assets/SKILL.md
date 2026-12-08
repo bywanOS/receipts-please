@@ -8,7 +8,9 @@ allowed-tools: Read, Glob, Grep
 
 > Receipts, Please: aset beneran, bukan gambar tangan AI.
 
-Bagian dari sistem Receipts, Please. Baca bersama `receipts.md` (core).
+Bagian dari sistem Receipts, Please. Baca bersama aturan inti
+(`receipts.md` di root repo; kalau skill terpasang tanpa repo,
+pakai `references/rules.md` di skill `receipts`).
 Skill ini lahir dari keluhan paling sering soal AI yang mendesain:
 ikon dan logo digambar ulang pakai bentuk asal-asalan, hasilnya
 kacau, padahal library aslinya ada dan gratis. Aturannya sederhana:
@@ -76,7 +78,9 @@ ulang halaman lisensinya sebelum rilis komersial (RP-26).
    dari screenshot, jangan menggambar ulang dari ingatan (RP-14, RP-25).
 5. **Catat kreditnya saat itu juga** (RP-26), bukan nanti:
    nama aset, sumber + URL, lisensi, tanggal ambil. File kredit
-   project adalah buktinya (RP-02).
+   project adalah buktinya (RP-02). Kerangkanya ada di
+   `assets/CREDITS.md` skill ini; salin ke project dan isi
+   per aset.
 6. **Tunjukkan hasilnya ke manusia** sebelum dipasang ke live
    (RP-06), di semua ukuran yang relevan (RP-12). Ikon yang bagus
    di 48px bisa jadi bubur di 16px; cek ukuran pakai sebenarnya.

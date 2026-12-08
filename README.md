@@ -62,6 +62,15 @@ disebut namanya.
 - **Aset.** Library dulu, gambar tangan terakhir (RP-25). Lisensi
   dicek per aset dan dicatat (RP-26). Logo brand tidak pernah
   dikarang (RP-27). Satu keluarga aset per project (RP-28).
+- **Layout.** Grid dan guide dinyatakan dulu sebelum dekorasi
+  (RP-40), spacing satu skala (RP-41), alignment dibuktikan
+  ukuran (RP-42, RP-49), komponen konsisten di semua breakpoint
+  (RP-43, RP-45). Tier Grid & Layout, RP-40 sampai RP-49.
+- **Proses.** Rahasia tidak bocor (RP-50), perintah destruktif
+  izin per perintah (RP-51), bug direproduksi dulu dan tes tidak
+  dilemahkan biar hijau (RP-52, RP-53), regresi area terkait
+  (RP-54), handoff multi-agent wajib bukti (RP-55), gate akhir
+  jujur sebagian/terhalang (RP-56). Tier Bukti Proses.
 
 ## Skill-nya
 
@@ -72,9 +81,17 @@ disebut namanya.
 | [`receipts-files`](skills/receipts-files/SKILL.md) | Keamanan file, backup, checkpoint, izin hapus |
 | [`receipts-report`](skills/receipts-report/SKILL.md) | Laporan jujur, handoff, audit bernomor |
 | [`receipts-assets`](skills/receipts-assets/SKILL.md) | Library ikon/font/vektor/ilustrasi/foto/3D + lisensi |
+| [`receipts-layout`](skills/receipts-layout/SKILL.md) | Grid & guide, spacing satu skala, alignment terukur, semua breakpoint, bukti screenshot asli |
+| [`receipts-testing`](skills/receipts-testing/SKILL.md) | Tes beneran, regresi, yang belum dites disebut |
+| [`receipts-debugging`](skills/receipts-debugging/SKILL.md) | Reproduksi, akar masalah, perubahan terkecil |
+| [`receipts-security`](skills/receipts-security/SKILL.md) | Rahasia, dependensi nyata, perintah destruktif |
+| [`receipts-orchestration`](skills/receipts-orchestration/SKILL.md) | Multi-agent: satu pemilik, handoff wajib bukti |
+| [`receipts-quality`](skills/receipts-quality/SKILL.md) | Gate akhir sebelum serah terima/rilis |
 
-Aturan lengkapnya, 28 aturan RP-01 sampai RP-28 dalam tiga tier
-(Pantangan, Bukti Dulu, Adab Kerja), tanda-tanda
+Aturan lengkapnya, 56 aturan RP-01 sampai RP-56 dalam enam tier
+(Pantangan, Bukti Dulu, Adab Kerja, Bukti Tampilan, Grid & Layout,
+Bukti Proses),
+tanda-tanda
 vibecoding, dan tes "Buktinya Mana?" (ADA BUKTINYA / OMONG DOANG) ada di
 [`receipts.md`](receipts.md).
 
@@ -114,6 +131,26 @@ lisensi terverifikasi, kegunaan, dan cara pakai tiap library:
 - [`GUIDE.md`](GUIDE.md): cara pasang dari nol, tiga jalur jujur.
   Tidak ada paket installer ajaib; yang ada file, skill pack,
   dan copy manual.
+- [`evals/scenarios.md`](evals/scenarios.md): 23 skenario uji
+  manual plus 2 skenario negatif, buat memastikan skill
+  benar-benar mengubah perilaku agent.
+- [`docs/candidate-rules.md`](docs/candidate-rules.md): kandidat
+  aturan yang belum jadi RP karena belum ada kejadian nyatanya.
+- [`CHANGELOG.md`](CHANGELOG.md): riwayat versi dan kontribusi.
+- Template ikut di dalam skill: `assets/` di `receipts`,
+  `receipts-assets`, dan `receipts-report` (laporan Buktinya
+  Mana?, file kredit aset, kerangka audit).
+
+## Untuk kontributor
+
+`receipts.md` adalah sumber aturan. Skill inti membawa salinannya
+di `skills/receipts/references/rules.md` supaya tetap lengkap saat
+terpasang sendirian. Habis mengedit `receipts.md`:
+
+```bash
+scripts/sync-rules.sh      # samakan salinan di dalam skill
+python3 scripts/check.py   # frontmatter, link, jumlah aturan, salinan
+```
 
 ## Kredit
 
@@ -122,7 +159,9 @@ Portfolio: [bywan.my.id](https://bywan.my.id) ·
 Threads: [@hello.bywan](https://www.threads.com/@hello.bywan)
 
 Dibuat bareng Wanna, AI agent-nya Bywan, yang jadi bahan
-pelajaran di sebagian besar aturan di atas.
+pelajaran di sebagian besar aturan di atas. Tambahan v0.2.0 dan
+v0.3.0 dibantu Claude dan ChatGPT, disaring Bywan dan Wanna;
+detailnya di [`CHANGELOG.md`](CHANGELOG.md).
 
 Semangatnya sejalan dengan antislop: cek dulu, baru ngomong.
 Bedanya, Receipts, Please menjaga kepercayaan prosesnya, bukan

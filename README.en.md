@@ -43,6 +43,16 @@ icons, and vibing too hard.
   Every asset's license is checked and recorded (RP-26). Brand
   logos are never invented or redrawn (RP-27). One asset family
   per project (RP-28).
+- **Layout.** Grid and guides declared before decoration (RP-40),
+  one spacing scale (RP-41), alignment proven by measurement
+  (RP-42, RP-49), consistent components at every breakpoint
+  (RP-43, RP-45). The Grid & Layout tier, RP-40 to RP-49.
+- **Process.** Secrets never leak (RP-50), destructive commands
+  need per-command permission (RP-51), bugs are reproduced before
+  fixing and tests are never weakened to go green (RP-52, RP-53),
+  regression checks on related areas (RP-54), multi-agent
+  handoffs carry evidence (RP-55), and the final gate reports
+  partial/blocked honestly (RP-56). The Bukti Proses tier.
 
 ## The skills
 
@@ -53,8 +63,15 @@ icons, and vibing too hard.
 | [`receipts-files`](skills/receipts-files/SKILL.md) | File safety, backups, checkpoints, delete permission |
 | [`receipts-report`](skills/receipts-report/SKILL.md) | Honest reports, handoffs, numbered audits |
 | [`receipts-assets`](skills/receipts-assets/SKILL.md) | Icon/font/vector/illustration/photo/3D libraries + licenses |
+| [`receipts-layout`](skills/receipts-layout/SKILL.md) | Grid & guides, one spacing scale, measured alignment, every breakpoint, real screenshot proof |
+| [`receipts-testing`](skills/receipts-testing/SKILL.md) | Real tests, regression, untested parts named |
+| [`receipts-debugging`](skills/receipts-debugging/SKILL.md) | Reproduce first, root cause, smallest change |
+| [`receipts-security`](skills/receipts-security/SKILL.md) | Secrets, real dependencies, destructive commands |
+| [`receipts-orchestration`](skills/receipts-orchestration/SKILL.md) | Multi-agent: one owner, evidence handoffs |
+| [`receipts-quality`](skills/receipts-quality/SKILL.md) | Final gate before handover/release |
 
-The full rulebook, 28 rules RP-01 to RP-28 in three tiers, warning
+The full rulebook, 56 rules RP-01 to RP-56 in six tiers
+(including Grid & Layout and Bukti Proses), warning
 signs of vibecoding, and the "Show Me The Receipts" test
 (PROVEN / JUST TALK per line), is in
 [`receipts.md`](receipts.md) (Indonesian).
@@ -80,4 +97,15 @@ Portfolio: [bywan.my.id](https://bywan.my.id) ·
 Threads: [@hello.bywan](https://www.threads.com/@hello.bywan)
 
 Made with Wanna, Bywan's AI agent, the cautionary tale behind
-most of these rules. License: MIT, see [`LICENSE`](LICENSE).
+most of these rules. The v0.2.0 and v0.3.0 additions were helped
+by Claude and ChatGPT and filtered by Bywan and Wanna; see
+[`CHANGELOG.md`](CHANGELOG.md). License: MIT, see
+[`LICENSE`](LICENSE).
+
+## For contributors
+
+`receipts.md` is the source of the rules. The core skill ships a
+copy at `skills/receipts/references/rules.md` so it stays complete
+when installed on its own. After editing `receipts.md`, run
+`scripts/sync-rules.sh` and `python3 scripts/check.py`. Manual
+test scenarios live in [`evals/scenarios.md`](evals/scenarios.md).

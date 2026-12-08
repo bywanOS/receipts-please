@@ -8,7 +8,9 @@ allowed-tools: Read, Write, Edit, Glob, Grep
 
 > Receipts, Please: laporan yang jujur.
 
-Bagian dari sistem Receipts, Please. Baca bersama `receipts.md` (core).
+Bagian dari sistem Receipts, Please. Baca bersama aturan inti
+(`receipts.md` di root repo; kalau skill terpasang tanpa repo,
+pakai `references/rules.md` di skill `receipts`).
 Skill ini mengatur bagaimana hasil kerja disampaikan ke manusia:
 pendek, berisi, statusnya persis kenyataan, dan buktinya ikut.
 
@@ -76,7 +78,21 @@ Sebelum meneruskan:
 Handoff yang baik dari agent pengirim berisi: keadaan terakhir
 yang terbukti, checkpoint di mana, yang belum dites apa, dan
 keputusan yang menunggu manusia. Handoff tanpa empat hal itu
-adalah cerita, bukan serah terima.
+adalah cerita, bukan serah terima. Format lengkapnya (agent,
+tugas, file yang diubah, output, bukti, tes, yang belum selesai,
+risiko/konflik, status verifikasi penerima) ada di
+`receipts-orchestration` (RP-55).
+
+## Status gate akhir (RP-56)
+
+Laporan serah terima/rilis menyebut status gate apa adanya:
+ADA BUKTINYA hanya kalau semua syarat wajib terpenuhi;
+SEBAGIAN kalau ada yang belum terverifikasi (disebut namanya);
+TERHALANG kalau ada kegagalan/risiko; BELUM JALAN kalau gate
+belum dijalankan. Build berhasil, tes lolos, dan UI dicoba
+dilaporkan sebagai tiga klaim terpisah. Skor numerik kualitas
+tanpa rubrik yang bisa diperiksa tidak ditulis. Pemeriksaan
+gate-nya sendiri ada di `receipts-quality`.
 
 ## Laporan audit (mode BONGKAR)
 
@@ -92,8 +108,9 @@ Usulan: perbarui link, lalu buka lagi dan screenshot hasilnya.
 
 - Nomor temuan stabil: manusia memilih nomor, nomor lain tidak
   disentuh. Temuan baru dapat nomor baru, bukan menyisip.
-- Prioritas dari tier: Pantangan TINGGI, Bukti Dulu
-  SEDANG, Adab Kerja RENDAH.
+- Prioritas dari tier: Pantangan dan RP-50/RP-51 TINGGI; Bukti
+  Dulu, Bukti Tampilan, Grid & Layout, dan sisa Bukti Proses
+  SEDANG; Adab Kerja RENDAH.
 - Setiap temuan membawa buktinya sendiri. Temuan tanpa bukti
   adalah pendapat; labeli sebagai pendapat atau buang.
 - Laporan tindak lanjut sesudah perbaikan: per nomor, apa yang
@@ -124,7 +141,17 @@ tidak akan percaya lagi.
 - [ ] Laporan pihak lain sudah diverifikasi sebelum diteruskan (RP-10)
 - [ ] Kabar buruk disampaikan apa adanya, tidak ditunda
 - [ ] Koreksi dan keputusan baru dicatat ke file aturan project (RP-23)
+- [ ] Pertanyaan ke manusia satu-satu, yang bisa dicek sendiri tidak ditanyakan (RP-22)
+
+## Template
+
+Kerangka siap isi ada di folder `assets/` skill ini:
+`assets/audit-template.md` (temuan BONGKAR, dipakai di
+`receipts-please/audit-001-YYYY-MM-DD.md`). Kerangka laporan
+"Buktinya Mana?" ada di `assets/buktinya-mana.md` skill
+`receipts`.
 
 Routing: cara mendapatkan buktinya ada di `receipts-evidence`;
 checkpoint dan keamanan file yang dilaporkan ada di
-`receipts-files`. Tes terakhirnya tetap "Buktinya Mana?" di core.
+`receipts-files`; handoff multi-agent di
+`receipts-orchestration`; gate akhir di `receipts-quality`. Tes terakhirnya tetap "Buktinya Mana?" di core.

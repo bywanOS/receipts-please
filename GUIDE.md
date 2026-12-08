@@ -15,9 +15,11 @@ membaca file aturan di folder project kamu setiap sesi mulai.
 File itu biasanya bernama `AGENTS.md`, `CLAUDE.md`, atau
 `GEMINI.md`, tergantung tool-nya.
 
-Receipts, Please adalah isi aturan itu: 28 aturan supaya AI kamu
-membuktikan hasil kerjanya, menjaga file kamu, melaporkan dengan
-jujur, dan memakai library aset beneran. Kamu tidak perlu bisa
+Receipts, Please adalah isi aturan itu: 56 aturan supaya AI kamu
+membuktikan hasil kerjanya, menjaga file dan rahasia kamu,
+melaporkan dengan jujur, memakai library aset beneran, membangun
+layout di atas grid yang rapi di semua ukuran layar, dan
+mengetes serta men-debug dengan bukti. Kamu tidak perlu bisa
 membaca code buat memakainya; buktinya berbentuk screenshot,
 link, log, dan file yang bisa kamu buka sendiri.
 
@@ -52,6 +54,14 @@ skill-nya ke tool kamu. Yang terpasang:
 - `receipts-report`: laporan jujur dan audit.
 - `receipts-assets`: library ikon/font/ilustrasi/foto/3D,
   lengkap dengan indeks referensinya.
+- `receipts-layout`: grid dan guide, spacing satu skala,
+  alignment terukur, cek semua breakpoint, bukti screenshot
+  asli.
+- `receipts-testing`: tes beneran dan regresi area terkait.
+- `receipts-debugging`: reproduksi dulu, akar masalah.
+- `receipts-security`: rahasia, dependensi, perintah destruktif.
+- `receipts-orchestration`: koordinasi multi-agent dan handoff.
+- `receipts-quality`: gate akhir sebelum serah terima/rilis.
 
 Jujur soal batasnya: tidak ada paket installer `npx receipts`
 atau sejenisnya. Jalur resminya cuma tiga di panduan ini.
@@ -84,6 +94,21 @@ Kalau AI bertanya mau mode mana, jawab 1 buat KAWAL, 2 buat BONGKAR.
 Sesudah itu, setiap AI bilang selesai, kamu berhak melihat
 laporan tes "Buktinya Mana?": daftar cek ADA BUKTINYA / OMONG DOANG dengan bukti per baris.
 Tidak ada gate, belum selesai.
+
+## Simpan pilihan mode (opsional)
+
+Biar AI tidak bertanya mode tiap sesi, simpan pilihanmu di
+`~/.config/receipts-please/settings.json` (Windows:
+`%APPDATA%\receipts-please\settings.json`):
+
+```json
+{ "mode": "kawal" }
+```
+
+Isinya `kawal`, `bongkar`, atau `ask` (tanya tiap sesi). Contoh
+file ada di `skills/receipts/assets/settings.example.json`.
+Instruksi sesi ("audit dulu, jangan edit") selalu menang atas
+file ini.
 
 ## Tiga kalimat yang paling sering kamu pakai
 

@@ -57,6 +57,43 @@ Copy-paste ke AI agent kamu. Ganti bagian dalam kurung siku.
 > Jangan ubah apa pun dulu, aku yang pilih nomor mana yang
 > diperbaiki.
 
+## Tes beneran (RP-54)
+
+> Jalankan tes yang relevan pakai perintah dari project ini.
+> Tunjukkan perintah dan log hasilnya, sebut apa yang diperiksa.
+> Sesudah fix, jalankan ulang kasus yang tadinya gagal dan cek
+> regresi area terkait. Yang belum dites sebut namanya.
+
+## Debugging (RP-52, RP-53)
+
+> Reproduksi dulu bug-nya dengan langkah minimal, tangkap error
+> persisnya, pisahkan fakta dan dugaan. Perbaiki akar masalahnya
+> dengan perubahan sekecil mungkin. Jangan lemahkan tes atau
+> telan error biar terlihat hijau.
+
+## Keamanan (RP-50, RP-51)
+
+> Cek tidak ada token, API key, atau isi `.env` yang bocor ke
+> chat, commit, log, atau screenshot. Perintah destruktif apa pun
+> tulis lengkap perintah dan dampaknya, minta izinku dulu per
+> perintah. Nama paket yang kamu sarankan cek dulu ada di
+> registry resminya.
+
+## Handoff multi-agent (RP-55)
+
+> Bagi tugasnya dengan satu pemilik per file. Setiap agent
+> mengembalikan perubahan, ringkasan, bukti yang bisa dibuka,
+> tes yang dijalankan, dan yang belum selesai. Kamu verifikasi
+> dari state nyata sebelum meneruskan ke aku.
+
+## Gate akhir (RP-56)
+
+> Sebelum bilang siap rilis, jalankan gate akhir: scope, bukti,
+> tes, regresi, keamanan, konsistensi versi/dokumentasi, dan
+> handoff. Statusnya jujur: sebagian sebut SEBAGIAN, terhalang
+> sebut TERHALANG. Build berhasil bukan berarti tes lolos dan
+> UI sudah dicoba.
+
 ---
 
 Sumber: [Receipts, Please](https://github.com/bywanOS/receipts-please) oleh [Bywan](https://bywan.my.id) bareng Wanna, AI agent-nya · Threads [@hello.bywan](https://www.threads.com/@hello.bywan).

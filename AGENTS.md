@@ -72,6 +72,104 @@ Jangan pernah bilang selesai sebelum ada bukti yang bisa dicek manusia.
     semua ADA BUKTINYA, dengan bukti per baris. Laporan yang masih
     ada OMONG DOANG-nya bukan laporan selesai.
 
+15. **Render sebelum rilis, acuan produk nyata (RP-29, RP-30).**
+    Semua halaman/mode/keadaan di-screenshot dan dilihat sendiri
+    sebelum rilis. Standar kualitas produk sejenis yang sudah
+    dipakai orang; prototype sendiri cuma wireframe.
+
+16. **Satu fokus, anti-kosong/kepotong/dobol (RP-31, RP-32, RP-33).**
+    Keadaan diam satu info, elemen hidden terbukti hilang, ukuran
+    wadah mengikuti isi terukur, satu fungsi satu tempat, kerangka
+    identik di semua halaman.
+
+17. **Ikon terbaca, kontrol nyata, terbaca di latar ramai
+    (RP-34, RP-36, RP-37).** Gear ya gear, align ya ikon align.
+    Kontrol pengaturan terhubung fungsi; transparansi tidak
+    mengorbankan keterbacaan; radius konsisten.
+
+18. **Performa diukur, update manusiawi (RP-35, RP-38).**
+    Angka CPU/memory dari perangkat pengguna, dilaporkan apa
+    adanya. Ada jalan update in-app; error ditulis buat manusia.
+
+19. **Screenshot asli, replika dilabeli (RP-39).**
+    Screenshot bukti dari aplikasi/build asli yang jalan (perangkat
+    pengguna atau CI yang menjalankan build dan menangkap
+    jendelanya sebagai artifact sebelum publish). Replika/prototype
+    data contoh wajib dilabeli "replika, bukan aplikasi asli" dan
+    tidak sah sebagai bukti hasil akhir.
+
+20. **Grid dulu, spacing satu skala, satu garis alignment
+    (RP-40, RP-41, RP-42).** Nyatakan kolom, gutter, margin, dan
+    container sebelum styling. Semua jarak dari satu skala
+    spacing, hubungan sama jaraknya sama. Elemen segaris di garis
+    yang sama; "tengah" dibuktikan ukuran, bukan kira-kira.
+
+21. **Komponen konsisten, hierarki jelas, semua breakpoint
+    (RP-43, RP-44, RP-45, RP-46).** Komponen sama ukurannya sama
+    di semua layar, nilai bersama jadi token. Satu fokus utama
+    per layar, skala tipografi bertingkat. Cek mobile, tablet,
+    desktop: tidak ada overflow, kepotong, atau tumpang tindih.
+    Tes konten nyata terpanjang dan keadaan kosong, bukan dummy
+    pendek.
+
+22. **Safe area, teks terbaca, bukti grid (RP-47, RP-48, RP-49).**
+    Hormati notch/safe area, target sentuh cukup besar, keadaan
+    hover/focus/active/disabled terlihat. Teks terbaca, tidak
+    kepotong, tidak menempel tepi. Klaim rapi/sejajar disertai
+    screenshot ber-guide atau nilai ukuran; revisi layout
+    before/after di viewport yang sama.
+
+23. **Berhenti saat bukti bertentangan, state nyata menang
+    (RP-08, RP-16).** Laporan/tracker/ingatan yang bertentangan
+    dengan file, repo, atau halaman live tidak dibangun di
+    atasnya. Kembalikan ke versi terakhir yang terbukti benar,
+    bilang apa yang karangan.
+
+24. **Bukti dari sumber nyata, laporan pihak lain dicek
+    (RP-09, RP-10).** Ringkasan AI tentang dirinya bukan bukti.
+    Handoff agent lain dicek ke state nyata sebelum diteruskan;
+    yang tidak bisa dicek disebut belum terverifikasi.
+
+25. **Tes bisa gagal dan dijalankan sendiri (RP-11, RP-13).**
+    Hijau hanya berarti kalau tesnya akan merah saat hasilnya
+    salah. Sebut apa yang diperiksa. Aplikasi dijalankan dan
+    diklik sendiri; error di log dilaporkan.
+
+26. **Nama dan angka dari sumber (RP-14).** Nama orang, harga,
+    tanggal, nomor disalin persis dari sumber, bukan ingatan.
+    Tidak ketemu: kosongkan dan sebut kosong.
+
+27. **Tanya satu-satu (RP-22).** Yang cuma manusia tahu
+    ditanyakan satu pertanyaan penentu. Yang bisa dicek sendiri
+    (file, log, halaman) dicek, bukan ditanya.
+
+28. **Rahasia tidak bocor (RP-50).** Token, API key, password,
+    dan isi `.env` tidak dicetak ke chat, commit, log, atau
+    screenshot. Nilai rahasia ditaruh manusia di `.env` yang
+    masuk `.gitignore`. Yang mungkin bocor dianggap hangus,
+    sarankan diganti.
+
+29. **Perintah destruktif izin per perintah (RP-51).**
+    Force-push, reset --hard, rm -rf, DROP TABLE, hapus
+    project/data: perintah ditulis lengkap, dampak disebut,
+    izin diminta sebelum jalan. "Gas aja" bukan izin.
+
+30. **Reproduksi dulu, akar masalah, tes tidak dilemahkan
+    (RP-52, RP-53).** Bug direproduksi sebelum diubah, fakta
+    dan dugaan dipisah, fix sekecil mungkin di penyebabnya.
+    Dilarang mengubah assertion/menelan error biar hijau.
+
+31. **Tes ulang dan regresi (RP-54).** Kasus yang tadinya
+    gagal dijalankan lagi sesudah fix, area terkait dicek
+    ulang. Tes tidak tersedia disebut "belum dites" (RP-03).
+
+32. **Handoff multi-agent dan gate jujur (RP-55, RP-56).**
+    Satu pemilik per file; handoff membawa bukti dan bagian
+    belum selesai; penerima memverifikasi state nyata. Gate
+    akhir: sebagian disebut SEBAGIAN, terhalang disebut
+    TERHALANG, tidak dibulatkan jadi pass, tidak ada skor
+    kualitas karangan.
+
 ## Kalau ragu
 
 Berhenti dan tanya, atau cek sumber aslinya (file, log, halaman live).

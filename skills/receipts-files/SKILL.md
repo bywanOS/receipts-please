@@ -8,7 +8,9 @@ allowed-tools: Read, Glob, Grep
 
 > Receipts, Please: keamanan file.
 
-Bagian dari sistem Receipts, Please. Baca bersama `receipts.md` (core).
+Bagian dari sistem Receipts, Please. Baca bersama aturan inti
+(`receipts.md` di root repo; kalau skill terpasang tanpa repo,
+pakai `references/rules.md` di skill `receipts`).
 Skill ini memegang satu kenyataan sederhana: agent AI bisa
 menghapus file, dan file yang hilang tidak peduli niatnya baik.
 Aturan di sini mencegah kehilangan yang tidak bisa dibatalkan.
@@ -86,6 +88,17 @@ supaya "kemarin masih bagus" bisa dikembalikan beneran.
   padahal yang baru sudah terpasang, dan sebaliknya. Verifikasi
   yang benar-benar tersaji, sebut kalau cache mungkin terlibat.
 
+## Rahasia dan perintah destruktif
+
+- File rahasia (`.env`, kunci, token) masuk zona **Asli** plus
+  satu aturan ekstra: isinya tidak pernah dicetak ke chat,
+  commit, log, atau screenshot (RP-50). Pastikan `.gitignore`
+  menutupnya sebelum commit pertama.
+- Perintah yang menghapus di luar file (force-push, reset
+  --hard, DROP TABLE, hapus project) ikut aturan hapus yang
+  sama: ditulis lengkap, dampak disebut, izin per perintah
+  (RP-51). Detailnya di `receipts-security`.
+
 ## Aset asli
 
 - Ikon dari library ikon, logo dari file logo aslinya (RP-20).
@@ -115,6 +128,7 @@ supaya "kemarin masih bagus" bisa dikembalikan beneran.
 - [ ] Tidak ada hapus/timpa tanpa izin eksplisit per file (RP-05)
 - [ ] Hasil baru di-preview dan disetujui sebelum dipasang ke live (RP-06)
 - [ ] Ikon/logo memakai aset asli, bukan gambar ulang (RP-20)
+- [ ] Tidak ada rahasia bocor, perintah destruktif izin per perintah (RP-50, RP-51)
 
 Routing: membuktikan file hasil benar-benar ada dan jalan adalah
 urusan `receipts-evidence`; melaporkan kehilangan, checkpoint,
