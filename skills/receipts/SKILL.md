@@ -11,8 +11,8 @@ allowed-tools: Read, Write, Edit, Glob, Grep
 Skill inti. File aturan lengkapnya ada di `references/rules.md`
 di folder skill ini (salinan persis dari `receipts.md` di root
 repo, supaya skill tetap lengkap waktu terpasang sendirian lewat
-`npx skills add`): 56 aturan RP-01 sampai RP-56 dalam enam tier
-(termasuk Grid & Layout dan Bukti Proses), dua mode pakai
+`npx skills add`): 124 aturan RP-01 sampai RP-124 dalam tiga belas tier
+(termasuk Ask, Progress, Revision, General, dan Build Experience), dua mode pakai
 (KAWAL/BONGKAR), dan tes "Buktinya Mana?". Skill ini adalah pintu
 masuknya: kapan Receipts, Please aktif, mode mana yang jalan, dan
 skill mana yang dimuat berikutnya.
@@ -55,12 +55,24 @@ kerja, bukan percakapan.
 | Folder project, backup, checkpoint, hapus/timpa, file klien | `receipts-files` |
 | Laporan status, handoff, ringkasan, audit BONGKAR | `receipts-report` |
 | Ikon, logo brand, font, ilustrasi, foto, pola, 3D | `receipts-assets` |
-| Layout, grid, alignment, spacing, breakpoint, screenshot UI | `receipts-layout` |
+
+Ikon universal (tong sampah, play, pause, pensil, plus, silang,
+simpan) tampil ikon saja tanpa label teks terlihat; tooltip +
+aria-label tetap, label hanya aksi ambigu/baru/berisiko (RP-57).
+Taste design: satu makna satu ikon (tidak dobel), layout rapi
+terukur dengan nilai ukuran render, review visual mata sendiri
+sebelum kirim (RP-58).
+| Layout, grid, alignment, spacing, whitespace/gap longgar, breakpoint, screenshot UI | `receipts-layout` |
+| Animasi, transisi, gesture, popover, tooltip, press/hover state, rasa gerak UI | `receipts-motion` |
 | Menjalankan tes, regresi, "sudah dites" | `receipts-testing` |
 | Bug, error, crash, perilaku rusak | `receipts-debugging` |
 | API key, token, `.env`, dependensi, perintah hapus/reset | `receipts-security` |
 | Kerja dibagi banyak agent/tool, handoff, tracker | `receipts-orchestration` |
 | Serah terima, rilis, publish, gate akhir | `receipts-quality` |
+| Bertanya, minta keputusan/izin, opsi, approval | `receipts-ask` |
+| Progres, antrean, status build/CI/rilis, persen | `receipts-progress` |
+| Koreksi, revisi beruntun, editan manusia | `receipts-revision` |
+| Aturan umum, dummy, capability, platform, build experience | `receipts-general` |
 | Semuanya sekaligus (project baru dari nol) | semuanya yang relevan |
 
 Ragu mau muat yang mana: muat `receipts-evidence`. Hampir semua
@@ -83,7 +95,7 @@ kegagalan vibecoding berawal dari klaim tanpa bukti.
 - **Tampilan dan layout dibuktikan, bukan diklaim**: render
   aplikasi asli dan acuan produk nyata (Tier Bukti Tampilan,
   RP-29 sampai RP-39), grid/guide dan alignment terukur
-  (Tier Grid & Layout, RP-40 sampai RP-49).
+  (Tier Grid & Layout, RP-40 sampai RP-49 plus RP-111 whitespace, RP-112 audit anomali, RP-113 paket preview efisien, RP-114 berpikir logis, RP-115 elemen berubah layout dihitung ulang, RP-116 gap side by side, RP-117 notifikasi satu kejadian digabung, RP-118 bukti end-to-end bunyi/trigger, RP-119 mode KAWAL aktif mengawal, RP-120 pola UI baku jangan diganti diam-diam, RP-121 fungsi jalan dulu tampilan dipoles sesudahnya, RP-122 gerbang ukur visual, klaim rapi tanpa angka adalah omong doang, RP-123 yang sudah fix dikunci regresi kegagalan gerbang, RP-124 gerak beralasan, rasa dibuktikan video bukan diklaim).
 - **Selesai = tes "Buktinya Mana?" semua ADA BUKTINYA** (RP-24), bukti per baris.
 
 ## Mode BONGKAR dalam satu paragraf

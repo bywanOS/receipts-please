@@ -75,3 +75,5 @@ Routing: cara memverifikasi klaimnya ada di `receipts-evidence`;
 menuliskan hasil integrasi ke manusia lewat `receipts-report`;
 gate akhirnya `receipts-quality`. Tes terakhirnya tetap
 "Buktinya Mana?" di core.
+
+- Mode KAWAL artinya agent aktif mengawal hasil sendiri dan mengejar bukti bolong sebelum pengguna menemukan cacatnya (RP-119); notifikasi satu kejadian digabung bukan ditumpuk (RP-117), fitur bunyi/trigger dibuktikan end-to-end di tangan pengguna (RP-118).

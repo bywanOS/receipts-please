@@ -90,6 +90,7 @@ Semua jawaban harus **tidak**:
 - [ ] Konten masuk safe area, target sentuh kekecilan, atau keadaan hover/focus/disabled hilang? *(RP-47)*
 - [ ] Teks susah dibaca, kepotong, atau menempel tepi wadahnya? *(RP-48)*
 - [ ] Klaim rapi/sejajar tanpa screenshot ber-guide atau nilai ukuran? *(RP-49)*
+- [ ] Ada whitespace/gap longgar tanpa alasan, atau bukti layout cuma gambaran/demo bukan live? *(RP-111)*
 
 ### Blok 6: Bukti Proses
 

@@ -158,3 +158,5 @@ Routing: bukti soal file dan backup lanjut ke `receipts-files`;
 menjalankan tesnya lewat `receipts-testing`; handoff multi-agent
 lewat `receipts-orchestration`; cara menuliskan hasil verifikasi
 ini ke manusia ada di `receipts-report`. Tes terakhirnya tetap "Buktinya Mana?" di core.
+
+- Notifikasi berulang satu kejadian digabung satu entri berkunci yang diperbarui, bukan ditumpuk (RP-117). Fitur bunyi/trigger wajib bukti end-to-end benar-benar dirasakan pengguna, jalur tes sama persis jalur kejadian asli, kegagalan tidak ditelan diam-diam (RP-118).

@@ -65,7 +65,8 @@ disebut namanya.
 - **Layout.** Grid dan guide dinyatakan dulu sebelum dekorasi
   (RP-40), spacing satu skala (RP-41), alignment dibuktikan
   ukuran (RP-42, RP-49), komponen konsisten di semua breakpoint
-  (RP-43, RP-45). Tier Grid & Layout, RP-40 sampai RP-49.
+  (RP-43, RP-45). Tier Grid & Layout, RP-40 sampai RP-49 plus RP-111
+  whitespace/gap longgar.
 - **Proses.** Rahasia tidak bocor (RP-50), perintah destruktif
   izin per perintah (RP-51), bug direproduksi dulu dan tes tidak
   dilemahkan biar hijau (RP-52, RP-53), regresi area terkait
@@ -82,15 +83,21 @@ disebut namanya.
 | [`receipts-report`](skills/receipts-report/SKILL.md) | Laporan jujur, handoff, audit bernomor |
 | [`receipts-assets`](skills/receipts-assets/SKILL.md) | Library ikon/font/vektor/ilustrasi/foto/3D + lisensi |
 | [`receipts-layout`](skills/receipts-layout/SKILL.md) | Grid & guide, spacing satu skala, alignment terukur, semua breakpoint, bukti screenshot asli |
+| [`receipts-motion`](skills/receipts-motion/SKILL.md) | Gerak beralasan: angka easing/durasi, bukti video, review Before/After/Why |
 | [`receipts-testing`](skills/receipts-testing/SKILL.md) | Tes beneran, regresi, yang belum dites disebut |
 | [`receipts-debugging`](skills/receipts-debugging/SKILL.md) | Reproduksi, akar masalah, perubahan terkecil |
 | [`receipts-security`](skills/receipts-security/SKILL.md) | Rahasia, dependensi nyata, perintah destruktif |
 | [`receipts-orchestration`](skills/receipts-orchestration/SKILL.md) | Multi-agent: satu pemilik, handoff wajib bukti |
 | [`receipts-quality`](skills/receipts-quality/SKILL.md) | Gate akhir sebelum serah terima/rilis |
+| [`receipts-ask`](skills/receipts-ask/SKILL.md) | Bertanya & minta keputusan: opsi tercek, satu tap, persetujuan terikat scope |
+| [`receipts-progress`](skills/receipts-progress/SKILL.md) | Kemajuan & antrean: status pipeline tidak dicampur, persen punya basis |
+| [`receipts-revision`](skills/receipts-revision/SKILL.md) | Revisi & koreksi: satu batch, rekap item-by-item, editan manusia verbatim |
+| [`receipts-general`](skills/receipts-general/SKILL.md) | Aturan umum lintas tugas + indeks Build Experience |
 
-Aturan lengkapnya, 56 aturan RP-01 sampai RP-56 dalam enam tier
+Aturan lengkapnya, 124 aturan RP-01 sampai RP-124 dalam tiga belas tier
 (Pantangan, Bukti Dulu, Adab Kerja, Bukti Tampilan, Grid & Layout,
-Bukti Proses),
+Bukti Proses, Ikon Universal, Taste Design, Ask, Progress, Revision,
+General, Build Experience),
 tanda-tanda
 vibecoding, dan tes "Buktinya Mana?" (ADA BUKTINYA / OMONG DOANG) ada di
 [`receipts.md`](receipts.md).
@@ -131,7 +138,7 @@ lisensi terverifikasi, kegunaan, dan cara pakai tiap library:
 - [`GUIDE.md`](GUIDE.md): cara pasang dari nol, tiga jalur jujur.
   Tidak ada paket installer ajaib; yang ada file, skill pack,
   dan copy manual.
-- [`evals/scenarios.md`](evals/scenarios.md): 23 skenario uji
+- [`evals/scenarios.md`](evals/scenarios.md): 28 skenario uji
   manual plus 2 skenario negatif, buat memastikan skill
   benar-benar mengubah perilaku agent.
 - [`docs/candidate-rules.md`](docs/candidate-rules.md): kandidat

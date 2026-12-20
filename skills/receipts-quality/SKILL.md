@@ -79,3 +79,5 @@ satu OMONG DOANG di tes core tetap OMONG DOANG (RP-24).
 Routing: bukti per butir diverifikasi lewat `receipts-evidence`,
 tesnya lewat `receipts-testing`, keamanannya lewat
 `receipts-security`, laporannya lewat `receipts-report`.
+
+Gate akhir wajib memeriksa RP-122 (gerbang ukur visual dengan angka, bukan klaim rapi) dan RP-123 (yang sudah fix tidak berubah diam-diam, perbandingan lawan checkpoint). Tanpa angka pengukuran dan perbandingan itu, gate belum lolos.

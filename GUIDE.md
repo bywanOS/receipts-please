@@ -15,7 +15,7 @@ membaca file aturan di folder project kamu setiap sesi mulai.
 File itu biasanya bernama `AGENTS.md`, `CLAUDE.md`, atau
 `GEMINI.md`, tergantung tool-nya.
 
-Receipts, Please adalah isi aturan itu: 56 aturan supaya AI kamu
+Receipts, Please adalah isi aturan itu: 124 aturan supaya AI kamu
 membuktikan hasil kerjanya, menjaga file dan rahasia kamu,
 melaporkan dengan jujur, memakai library aset beneran, membangun
 layout di atas grid yang rapi di semua ukuran layar, dan
@@ -57,11 +57,18 @@ skill-nya ke tool kamu. Yang terpasang:
 - `receipts-layout`: grid dan guide, spacing satu skala,
   alignment terukur, cek semua breakpoint, bukti screenshot
   asli.
+- `receipts-motion`: gerak beralasan ala Emil Kowalski, angka
+  easing/durasi, bukti video, review Before/After/Why.
 - `receipts-testing`: tes beneran dan regresi area terkait.
 - `receipts-debugging`: reproduksi dulu, akar masalah.
 - `receipts-security`: rahasia, dependensi, perintah destruktif.
 - `receipts-orchestration`: koordinasi multi-agent dan handoff.
 - `receipts-quality`: gate akhir sebelum serah terima/rilis.
+- `receipts-ask`: bertanya dan minta keputusan tanpa membebani.
+- `receipts-progress`: kemajuan dan antrean apa adanya.
+- `receipts-revision`: koreksi beruntun ditangani tuntas.
+- `receipts-general`: aturan umum lintas tugas plus indeks
+  Build Experience.
 
 Jujur soal batasnya: tidak ada paket installer `npx receipts`
 atau sejenisnya. Jalur resminya cuma tiga di panduan ini.

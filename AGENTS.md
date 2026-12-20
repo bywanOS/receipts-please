@@ -169,6 +169,189 @@ Jangan pernah bilang selesai sebelum ada bukti yang bisa dicek manusia.
     akhir: sebagian disebut SEBAGIAN, terhalang disebut
     TERHALANG, tidak dibulatkan jadi pass, tidak ada skor
     kualitas karangan.
+33. **Ikon universal ikon saja (RP-57).** Tong sampah, play,
+    pause, pensil, plus, silang, simpan: tanpa label teks
+    terlihat, tooltip + aria-label tetap. Label hanya aksi
+    ambigu/baru/berisiko.
+34. **Taste design (RP-58).** Bukti bukan cuma fungsi: satu
+    makna satu ikon (tidak dobel), layout rapi terukur (gap
+    satu token, kartu rata, aksi rata, nilai ukuran render),
+    review visual mata sendiri sebelum kirim.
+
+35. **Siapkan dulu, baru tanya (RP-59, RP-60).** Riset dan cek
+    sendiri dulu; pertanyaan keputusan datang dengan opsi tercek,
+    konsekuensi, dan rekomendasi, bisa dijawab satu tap. Pilihan
+    manusia dicatat beserta waktunya.
+36. **Persetujuan terikat scope dan lapisan (RP-61, RP-62).**
+    "Gas" menyetujui persis yang ditunjukkan; ACC preview bukan
+    ACC publish/install/backend. Default agent bukan komitmen
+    manusia. Penolakan dan hold adalah hard stop, draft disimpan.
+37. **Jangan tanya ulang, sebut permukaan persisnya (RP-63,
+    RP-64).** Vonis pending diparkir, jangan di-nag. App vs
+    prototype vs website, incoming vs outgoing, installer vs
+    portable disebut eksplisit sebelum edit.
+38. **Bilang dulu sebelum mengganggu mesin manusia (RP-65,
+    RP-66).** Install/restart yang menutup app dikabari dan
+    tunggu gas. Rahasia/identitas diisi manusia di tempat
+    resminya, tidak lewat chat; field rahasia tertutup default.
+39. **Progress apa adanya (RP-67, RP-68, RP-69).** Kabari saat
+    due ke channel yang disepakati. Nomor, waktu, nama jalur
+    (CI/Build/Release) persis. Status antre/build/artifact/
+    publish/install/vonis tidak dicampur; portable bukan installer.
+40. **Persen punya basis, overall bukan vonis (RP-70, RP-71,
+    RP-72).** Persen dari checklist terhitung, publish terpisah.
+    Antrean/blokir disebut sebabnya. Hasil per bagian dan
+    penyebab; batal kapasitas bukan gagal kode; PASS lokal bukan
+    terbukti di perangkat.
+41. **Angka dan kegagalan jujur (RP-73, RP-74).** Performa sebut
+    metrik, cakupan, kondisi, perangkat. Kegagalan sebut dampak
+    dan langkah berikut; rate limit hard stop, infrastruktur
+    dipisah dari bug kode.
+42. **Revisi satu batch, rekap item-by-item (RP-75, RP-76).**
+    Koreksi beruntun dicatat semua dan dikerjakan sekaligus.
+    Laporan selesai menyebut lagi revisinya dan status tiap
+    butir; kelengkapan mengalahkan singkat.
+43. **Revisi lama ikut, editan manusia verbatim (RP-77, RP-78,
+    RP-79).** Semua koreksi lama dibawa ke versi berikutnya,
+    fakta disapu semua kemunculan, konflik di-flag. Editan
+    manusia dikirim persis. Scope beku dan bagian ACC dikunci.
+44. **Satu bug audit semua sejenis (RP-80, RP-81, RP-82).**
+    Perbaikan menyapu permukaan sekelas, ganti nama/versi disapu
+    sampai skrip dan manifest. Self-review lawan versi
+    sebelumnya, satu push sesudah vonis. Paket review sesuai cara
+    manusia melihat; vonis perangkat menutup revisi; backlog di
+    file, bukan chat.
+45. **Aturan umum (RP-83, RP-84, RP-85, RP-86).** Kata manusia
+    verbatim, bahasa mengikuti penerima, teks paste bisa disalin.
+    Jangan menebak yang manusia tahu. Riset original dulu,
+    redesign struktur. Dummy/fallback/data palsu dilabeli.
+46. **Capability, identitas, platform (RP-87, RP-88, RP-89).**
+    Fitur yang tidak ada disebut tidak ada. Satu identitas, satu
+    sesi, satu pemilik antrean. Aturan platform dibaca sebelum
+    submit dan tidak diakali.
+47. **Jalur buntu, memori, fondasi (RP-90, RP-91, RP-92).**
+    Rute terblokir dicarikan jalan sah lain; crawl tidak
+    dipercaya. Memori bersama terkurasi, topik dipisah, kontribusi
+    diselamatkan. Fondasi stabil dipakai ulang, file dibedah,
+    file generate tidak diedit tangan.
+48. **Build experience editor dan web (RP-93, RP-94, RP-95).**
+    Gestur dites gerakannya dan tidak membunuh gestur lama.
+    Deliverable bisa diedit, aset asli dipakai langsung. Web
+    dibuktikan dari yang tersaji; reduced-motion bukan kill
+    switch; cleanup terukur.
+49. **Build experience desktop dan rilis (RP-96, RP-97, RP-98).**
+    GUI dites di sesi interaktif manusia, senyap satu langkah.
+    Rilis berurutan, manifest terakhir, identitas artefak persis,
+    live diverifikasi checksum. Update tidak downgrade, data
+    bertahan, sesi terisolasi.
+50. **Build experience ringan dan paket (RP-99, RP-100, RP-101).**
+    Ringan diukur idle total termasuk proses pembantu; yang
+    tersembunyi berhenti bekerja. Paket dites mesin bersih dan
+    perangkat tertua; media benar-benar berputar. Alat cek dibaca
+    angkanya; tes tidak jalan bukan lulus.
+51. **Build experience proses dan status (RP-102, RP-103,
+    RP-104).** Lingkungan berhenti dan fondasi dijaga, dry-run
+    dulu. Proses panjang berbatas dan bisa dibatalkan; data
+    invalid dibersihkan di pembuatnya. Status UI tidak bohong;
+    probe bukan bukti decode.
+52. **Build experience tampilan dan platform (RP-105, RP-106,
+    RP-107).** Overflow dirancang, geometri dipaku, kontras
+    kombinasi terburuk dihitung. Keadaan selesai/kosong persisten.
+    Platform sekunder checklist sendiri; paritas tidak diklaim;
+    salinan kode sinkron ber-hash.
+53. **Whitespace disengaja (RP-111).** Gap longgar tanpa alasan
+    adalah bug layout: isi mengisi wadah sampai padding satu
+    token, tidak ada padding bertumpuk/kartu-dalam-kartu;
+    biasakan gap antar sisi diperhatikan, jarak isi ke tiap
+    tepi wadah (atas/bawah/kiri/kanan) diukur konsisten satu
+    token semua sisi, bukti layout render live data nyata
+    bukan gambaran/demo.
+54. **Inisiatif audit anomali (RP-112).** Audit sendiri anomali
+    sejenis sebelum serah terima: kontrol dobel dua tempat,
+    teks kepotong sudut, label tidak ketemu. Jelas salah dan
+    aman: benerin di batch yang sama + sebut di rekap. Mengubah
+    rasa/keputusan produk: konfirmasi dulu dengan bukti.
+55. **Build experience backend, video, format (RP-108, RP-109,
+    RP-110).** Data tidak ke layanan tanpa auth, kunci tidak
+    polos, backend sukses dites runtime. Metadata dikunci sebelum
+    upload; teks deterministik. Format persis, cleanup terukur,
+    hapus dibedakan sembunyi vs permanen.
+
+56. **Paket preview efisien (RP-113).** Preview buat memilih/
+    membandingkan opsi disusun matriks/contact sheet sekali
+    pandang (baris × kolom, label jelas, sel seragam), bukan
+    satu item satu halaman. Satu halaman per item hanya buat
+    detail yang harus dibaca besar, sesudah halaman ringkasan.
+    Matriks wajib memaksimalkan space halaman: tile sebesar
+    mungkin, tidak menyisakan area kosong besar sampai tile
+    kecil tidak terbaca. Jumlah halaman disebut di laporan.
+57. **Berpikir logis, satu makna satu penanda (RP-114).**
+    Sebelum menambah elemen/penanda/langkah, cek fungsinya
+    sudah terpenuhi elemen yang ada atau belum. Status aktif
+    cukup satu tanda (warna saja, jangan ditambah titik);
+    penanda kedua hanya kalau membawa informasi lain.
+    Elemen tanpa alasan fungsi dicabut; anomali logika
+    diaudit sendiri sekelas RP-112.
+58. **Elemen berubah, layout dihitung ulang (RP-115).**
+    Elemen ditambah/dicabut/dipindah: gap, alignment, dan
+    distribusi ruang sekitarnya dirapikan ulang di batch
+    yang sama. Jangan tinggalkan bekas susunan lama
+    (spacing sempit sisa elemen yang sudah pergi, lubang
+    bekas elemen dicabut); audit sendiri sekelas
+    RP-112/RP-114.
+59. **Gap side by side (RP-116).** Elemen berdampingan
+    dicek sebagai satu grup: tinggi blok sama atau sejajar
+    atas/bawah disengaja, baseline teks konsisten, gap
+    antar elemen satu token, inset sisi luar konsisten,
+    tidak ada yang kepotong atau menonjol sebelah tanpa
+    alasan. Penguatan RP-111/RP-115, dibuktikan ukuran
+    atau screenshot ber-guide.
+
+60. **Notifikasi satu kejadian digabung (RP-117).**
+    Pengingat berulang (15/10/5/tepat waktu) satu entri
+    berkunci yang diperbarui isinya, bukan tumpukan entri.
+61. **Bunyi/trigger bukti end-to-end (RP-118).** Suara dan
+    pengingat terjadwal selesai hanya kalau kejadian aslinya
+    benar-benar dirasakan pengguna di perangkatnya; jalur tes
+    sama persis jalur asli; kegagalan tidak ditelan diam-diam;
+    aset yang tidak ada disebut sebagai akar masalah.
+62. **KAWAL aktif mengawal (RP-119).** Agent audit sendiri,
+    kejar bukti bolong, dan sebut rencana buktinya tiap batch;
+    cacat yang ditemukan pengguna duluan adalah kegagalan
+    kawal, jadi aturan tetap + sapu sejenisnya.
+63. **Pola UI baku jangan diganti diam-diam (RP-120).**
+    Kontrol baru sejenis ikut pola permukaan yang sudah ada
+    (dropdown = popout overlay, bukan expand inline yang
+    menggeser konten); audit pola sebelum bikin varian baru,
+    penyimpangan butuh alasan + persetujuan pengguna.
+64. **Fungsi jalan dulu, tampilan sesudahnya (RP-121).**
+    Kunci daftar fungsi + cara buktinya, satu batch sampai
+    tutup, demo, install sekali, audit live, baru poles,
+    lalu checkpoint. Fungsi belum jalan belum poles, demo
+    belum ACC belum install, audit belum jalan belum
+    checkpoint.
+65. **Aturan visual wajib diukur (RP-122).** Sebelum serah
+    terima, screenshot live diperbesar per permukaan dan
+    diukur angkanya: padding empat sisi, gap, jarak teks ke
+    tepi. Radius bersarang konsentris (dalam = luar dikurangi
+    padding), stroke konsisten semua sisi, tidak ada teks/
+    kartu menyentuh atau kepotong tepi. Klaim rapi tanpa
+    angka adalah omong doang.
+66. **Yang sudah fix dikunci (RP-123).** Daftar kunci berisi
+    yang sudah fix/ACC + buktinya; batch berikut tidak
+    mengubahnya diam-diam. Permukaan disentuh dibandingkan
+    lawan checkpoint terakhir sebelum laporan; regresi yang
+    ditemukan pengguna adalah kegagalan gerbang, disapu
+    sejenisnya dan masuk daftar anomali terlarang.
+67. **Gerak harus punya alasan, rasa dibuktikan (RP-124).**
+    Setiap animasi menjawab "kenapa gerak?": konsistensi
+    ruang, penanda keadaan, umpan balik, atau mencegah
+    lompatan kasar. "Biar keren" di elemen yang sering
+    dilihat adalah pelanggaran. Easing, durasi, dan timing
+    hover/press disebut angkanya; klaim "enak/mulus" wajib
+    video/GIF dari app asli atau pengukuran frame, bukan
+    screenshot diam. Review animasi format Before/After/Why,
+    persetujuan diperoleh, bukan diasumsikan.
 
 ## Kalau ragu
 

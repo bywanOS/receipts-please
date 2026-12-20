@@ -56,7 +56,7 @@ elif read(bundled) != read("receipts.md"):
     errors.append(f"{bundled} beda dari receipts.md (jalankan scripts/sync-rules.sh)")
 
 # 4. Aturan RP-xx: terdefinisi sekali, terpakai di skill, tercakup di AGENTS.md
-headings = re.findall(r"^#### (RP-\d\d)", read("receipts.md"), re.M)
+headings = re.findall(r"^#### (RP-\d+)", read("receipts.md"), re.M)
 rules = set(headings)
 n = len(rules)
 if n == 0:
@@ -70,7 +70,7 @@ for r in sorted(rules):
     if r not in read("AGENTS.md"):
         warns.append(f"{r} tidak ada di AGENTS.md (jalur copy manual jadi lebih longgar)")
 for p in glob.glob("**/*.md", recursive=True):
-    unknown = set(re.findall(r"RP-\d\d", read(p))) - rules
+    unknown = set(re.findall(r"RP-\d+", read(p))) - rules
     if unknown and not p.startswith("docs/"):
         errors.append(f"{p}: menyebut aturan yang tidak ada {sorted(unknown)}")
 

@@ -13,7 +13,7 @@ Bagian dari sistem Receipts, Please. Baca bersama `receipts.md`
 (core; kalau skill terpasang tanpa repo, pakai
 `references/rules.md` di skill `receipts`). Skill ini memegang
 Tier 4 Bukti Tampilan dan Tier 5 Grid & Layout, RP-29 sampai
-RP-49: cara layout aplikasi dan website dibangun di atas grid
+RP-49 plus RP-111 (whitespace), RP-112 (audit anomali), RP-113 (paket preview efisien), RP-114 (berpikir logis), RP-115 (elemen berubah, layout dihitung ulang), RP-116 (gap side by side), RP-120 (pola UI baku jangan diganti diam-diam), RP-122 (aturan visual tanpa pengukuran adalah omong doang: gerbang ukur padding empat sisi/gap/jarak teks ke tepi, radius bersarang konsentris, tidak ada yang kepotong tepi): cara layout aplikasi dan website dibangun di atas grid
 yang dinyatakan, dan cara membuktikannya dengan screenshot asli
 dan angka, bukan klaim.
 
@@ -91,7 +91,7 @@ bareng Wanna. Repo: bywanOS/receipts-please.
   "replika, bukan aplikasi asli" dan tidak sah sebagai bukti
   hasil akhir.
 
-### Grid & Layout (RP-40 sampai RP-49)
+### Grid & Layout (RP-40 sampai RP-49, plus RP-111)
 
 - [ ] **RP-40 Grid dulu sebelum dekorasi:** kolom, gutter,
   margin, dan container dinyatakan tertulis sebelum styling,
@@ -126,11 +126,19 @@ bareng Wanna. Repo: bywanOS/receipts-please.
 - [ ] **RP-49 Bukti grid:** klaim sejajar/konsisten/rapi disertai
   screenshot overlay grid/guide atau nilai ukurannya; revisi
   layout before/after di viewport dan keadaan yang sama.
+- [ ] **RP-111 Whitespace disengaja:** tidak ada gap longgar
+  tanpa alasan; isi mengisi wadah sampai padding satu token,
+  tidak ada padding bertumpuk/kartu-dalam-kartu; biasakan gap
+  antar sisi diperhatikan: jarak isi ke tiap tepi wadah (atas,
+  bawah, kiri, kanan) diukur konsisten satu token semua sisi,
+  bukti layout render live data nyata.
 
 ## Yang bukan bukti layout
 
 - **Screenshot satu lebar.** Rapi di desktop tidak membuktikan
   mobile dan tablet; tiap breakpoint bukti sendiri (RP-45).
+- **Gap longgar dibiarkan.** Whitespace tanpa alasan (inset
+  dobel, wadah kegedean) adalah bug, bukan lega (RP-111).
 - **Render replika.** Mockup yang menyerupai aplikasi membuktikan
   arah desain, bukan hasil akhir (RP-39).
 - **"Sudah konsisten" tanpa angka.** Konsistensi adalah nilai
@@ -155,3 +163,31 @@ membuktikan yang bekerja); ikon, font, dan aset yang dipakai di
 layout diambil lewat `receipts-assets`; klaim "sudah rapi" tanpa
 bukti ditangkap `receipts-evidence`. Tes terakhirnya tetap
 "Buktinya Mana?" di core.
+
+- Audit anomali sendiri sebelum serah terima (RP-112): kontrol
+  dobel dua tempat dan teks kepotong sudut adalah bug; yang jelas
+  dibenerin di batch, yang mengubah rasa dikonfirmasi dengan bukti.
+- Paket preview efisien (RP-113): opsi buat dipilih/dibandingkan
+  disusun matriks/contact sheet sekali pandang (baris × kolom,
+  label jelas, sel seragam), bukan satu item satu halaman;
+  detail besar menyusul sesudah halaman ringkasan, jumlah
+  halaman disebut di laporan. Matriks wajib memaksimalkan space
+  halaman: grid dihitung dari sisa ruang nyata, tile sebesar
+  mungkin, catatan dipadatkan/masuk sel kosong — area kosong
+  besar sampai tile kecil tidak terbaca adalah bug.
+- Berpikir logis (RP-114): sebelum menambah elemen/penanda/
+  langkah, cek fungsinya sudah terpenuhi elemen yang ada
+  atau belum; satu makna satu penanda (status aktif cukup
+  warna, jangan ditambah titik), elemen tanpa alasan
+  fungsi dicabut, anomali logika diaudit sendiri (RP-112).
+- Elemen berubah, layout dihitung ulang (RP-115): elemen
+  ditambah/dicabut/dipindah, gap/alignment/distribusi
+  ruang sekitarnya dirapikan ulang di batch yang sama;
+  bekas susunan lama (spacing sempit sisa elemen yang
+  sudah pergi, lubang bekas elemen dicabut) adalah bug,
+  audit sendiri sekelas RP-112/RP-114.
+- Gap side by side (RP-116): elemen berdampingan dicek
+  satu grup, tinggi blok sama atau sejajar atas/bawah
+  disengaja, baseline teks konsisten, gap antar elemen
+  satu token, inset sisi luar konsisten, tidak kepotong
+  atau menonjol sebelah; buktikan ukuran/guide (RP-49).
