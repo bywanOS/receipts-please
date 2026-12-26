@@ -10,7 +10,7 @@ Bikin aplikasi pakai AI, tanpa vibecoding.
 [![Lisensi MIT](https://img.shields.io/badge/lisensi-MIT-1a1a1a?style=flat-square)](LICENSE)
 ![Untuk non-developer](https://img.shields.io/badge/untuk-non--developer-1a1a1a?style=flat-square)
 
-[Pasang](#pasang) · [Sebelum & sesudah](#sebelum-dan-sesudah) ·
+[Instalasi](#instalasi) · [Sebelum & sesudah](#sebelum-dan-sesudah) ·
 [Yang dijaga](#yang-dijaga) · [Skill-nya](#skill-nya) ·
 [Library aset](#library-aset-yang-diindeks) · [English](README.en.md)
 
@@ -18,29 +18,30 @@ Bikin aplikasi pakai AI, tanpa vibecoding.
 
 ---
 
-> Vibe itu buat draft pertama. Sisanya verifikasi.
-> Satu pertanyaan buat semuanya: **buktinya mana? Show me the receipts.**
+> Vibe itu untuk draft pertama. Sisanya verifikasi.
+> Satu pertanyaan untuk semuanya: **buktinya mana? Show me the receipts.**
 
-Buat orang yang bukan developer — desainer, creator, editor, pemilik
-bisnis — yang lagi bikin aplikasi, website, atau script pakai bantuan AI.
+Untuk non-developer — desainer, creator, editor, dan pemilik bisnis —
+yang sedang membangun aplikasi, website, atau script dengan bantuan AI.
 Receipts, Please bukan anti-AI. AI-nya tetap yang nulis code dan
 mendesain. Yang dilawan itu kebiasaan asal percaya: prompt, hasil keluar,
 langsung dianggap beres, padahal belum ada buktinya.
 
 Gw [Bywan](https://bywan.my.id), brand & motion designer, bukan developer.
-Gw bikin ini bareng Wanna, AI agent gw, setelah dia ketahuan mengarang
-hasil tes dan commit, menggambar ikon asal-asalan, dan terlalu vibe-vibe.
+Gw mengembangkan ini bersama Wanna, AI agent gw, setelah ia terbukti
+mengarang hasil tes dan commit, menggambar ikon asal-asalan, dan terlalu
+mengandalkan vibe.
 
-## Pasang
+## Instalasi
 
 ```bash
 npx skills add bywanOS/receipts-please
 ```
 
-Atau satu file saja: download [`receipts.md`](receipts.md), taruh di folder
-project, bilang ke AI kamu "baca dan ikuti". Panduan lengkap buat
-non-developer ada di [`GUIDE.md`](GUIDE.md). English summary:
-[`README.en.md`](README.en.md).
+Atau gunakan satu file saja: unduh [`receipts.md`](receipts.md), letakkan
+di folder project, lalu minta AI kamu membacanya dan mengikutinya.
+Panduan lengkap untuk non-developer tersedia di [`GUIDE.md`](GUIDE.md).
+Ringkasan bahasa Inggris: [`README.en.md`](README.en.md).
 
 ## Sebelum dan sesudah
 
@@ -61,7 +62,7 @@ diganti log-nya, dan yang belum dites disebut namanya.
 | **Laporan** | Status persis kenyataan, tidak naik sendiri (RP-15). Laporan agent lain diverifikasi sebelum diteruskan (RP-10). Karangan yang ketahuan dikembalikan ke versi terakhir yang benar, bukan ditumpuk karangan baru (RP-08). |
 | **Aset** | Library dulu, gambar tangan terakhir (RP-25). Lisensi dicek per aset dan dicatat (RP-26). Logo brand tidak pernah dikarang (RP-27). Satu keluarga aset per project (RP-28). |
 | **Layout** | Grid dan guide dinyatakan dulu sebelum dekorasi (RP-40), spacing satu skala (RP-41), alignment dibuktikan ukuran (RP-42, RP-49), komponen konsisten di semua breakpoint (RP-43, RP-45). Tier Grid & Layout, RP-40 sampai RP-49 plus RP-111 whitespace/gap longgar. |
-| **Proses** | Rahasia tidak bocor (RP-50), perintah destruktif izin per perintah (RP-51), bug direproduksi dulu dan tes tidak dilemahkan biar hijau (RP-52, RP-53), regresi area terkait (RP-54), handoff multi-agent wajib bukti (RP-55), gate akhir jujur sebagian/terhalang (RP-56). Tier Bukti Proses. |
+| **Proses** | Rahasia tidak bocor (RP-50), perintah destruktif izin per perintah (RP-51), bug direproduksi dulu dan tes tidak dilemahkan agar hijau (RP-52, RP-53), regresi area terkait (RP-54), handoff multi-agent wajib bukti (RP-55), gate akhir jujur sebagian/terhalang (RP-56). Tier Bukti Proses. |
 
 ## Skill-nya
 
@@ -97,7 +98,7 @@ terverifikasi, kegunaan, dan cara pakai tiap library:
 
 | Jenis | Isinya | Indeks |
 |---|---|---|
-| **Ikon** | Phosphor, Lucide, Tabler, Heroicons, Material Symbols, Simple Icons buat logo brand, Iconify buat cari lintas set | [`references/icons.md`](skills/receipts-assets/references/icons.md) |
+| **Ikon** | Phosphor, Lucide, Tabler, Heroicons, Material Symbols, Simple Icons untuk logo brand, Iconify untuk cari lintas set | [`references/icons.md`](skills/receipts-assets/references/icons.md) |
 | **Font** | Google Fonts, Fontshare, plus sumber pasangan font Fontpair, Typewolf, Fontshare Pairs | [`references/fonts.md`](skills/receipts-assets/references/fonts.md) |
 | **Vektor** | SVG Repo, Openclipart, dan cara membaca lisensi per file | [`references/vectors.md`](skills/receipts-assets/references/vectors.md) |
 | **Ilustrasi** | unDraw, Open Peeps, Open Doodles, Humaaans, Storyset, Blush, ManyPixels, lengkap dengan tier gratis ber-atribusi dan berbayarnya | [`references/illustrations.md`](skills/receipts-assets/references/illustrations.md) |
@@ -109,10 +110,10 @@ terverifikasi, kegunaan, dan cara pakai tiap library:
 | File | Isinya |
 |---|---|
 | [`AGENTS.md`](AGENTS.md) | Aturan siap copy ke project kamu |
-| [`CHECKLIST.md`](CHECKLIST.md) | Checklist "beres" versi non-developer, buat kamu pegang sendiri |
-| [`PROMPTS.md`](PROMPTS.md) | Prompt siap copy buat minta bukti, checkpoint, dan laporan jujur |
+| [`CHECKLIST.md`](CHECKLIST.md) | Checklist "beres" versi non-developer, untuk kamu pegang sendiri |
+| [`PROMPTS.md`](PROMPTS.md) | Prompt siap copy untuk minta bukti, checkpoint, dan laporan jujur |
 | [`GUIDE.md`](GUIDE.md) | Cara pasang dari nol, tiga jalur jujur. Tidak ada paket installer ajaib; yang ada file, skill pack, dan copy manual |
-| [`evals/scenarios.md`](evals/scenarios.md) | 28 skenario uji manual plus 2 skenario negatif, buat memastikan skill benar-benar mengubah perilaku agent |
+| [`evals/scenarios.md`](evals/scenarios.md) | 28 skenario uji manual plus 2 skenario negatif, untuk memastikan skill benar-benar mengubah perilaku agent |
 | [`docs/candidate-rules.md`](docs/candidate-rules.md) | Kandidat aturan yang belum jadi RP karena belum ada kejadian nyatanya |
 | [`CHANGELOG.md`](CHANGELOG.md) | Riwayat versi dan kontribusi |
 
@@ -124,7 +125,7 @@ audit).
 
 `receipts.md` adalah sumber aturan. Skill inti membawa salinannya di
 `skills/receipts/references/rules.md` supaya tetap lengkap saat terpasang
-sendirian. Habis mengedit `receipts.md`:
+sendirian. Setelah mengedit `receipts.md`:
 
 ```bash
 scripts/sync-rules.sh      # samakan salinan di dalam skill
@@ -137,12 +138,13 @@ Gw Bywan, brand & motion designer, Depok.
 Portfolio: [bywan.my.id](https://bywan.my.id) ·
 Threads: [@hello.bywan](https://www.threads.com/@hello.bywan)
 
-Gw bikin ini bareng Wanna, AI agent gw, yang jadi bahan pelajaran di
+Gw mengembangkan ini bersama Wanna, AI agent gw, yang menjadi bahan
+pelajaran di
 sebagian besar aturan di atas. Tambahan v0.2.0 dan v0.3.0 dibantu Claude
 dan ChatGPT, gw saring bareng Wanna; detailnya di
 [`CHANGELOG.md`](CHANGELOG.md).
 
-Semangatnya sejalan dengan antislop: cek dulu, baru ngomong. Bedanya,
+Semangatnya sejalan dengan antislop: periksa dulu, baru bicara. Bedanya,
 Receipts, Please menjaga kepercayaan prosesnya, bukan tampilan hasilnya.
 
 Lisensi: MIT, lihat [`LICENSE`](LICENSE). Versi: lihat [`VERSION`](VERSION).
