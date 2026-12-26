@@ -27,8 +27,8 @@ Receipts, Please bukan anti-AI. AI-nya tetap yang nulis code dan
 mendesain. Yang dilawan itu kebiasaan asal percaya: prompt, hasil keluar,
 langsung dianggap beres, padahal belum ada buktinya.
 
-Dibuat oleh [Bywan](https://bywan.my.id), brand & motion designer, bukan
-developer, bareng Wanna, AI agent-nya, setelah AI itu ketahuan mengarang
+Gw [Bywan](https://bywan.my.id), brand & motion designer, bukan developer.
+Gw bikin ini bareng Wanna, AI agent gw, setelah dia ketahuan mengarang
 hasil tes dan commit, menggambar ikon asal-asalan, dan terlalu vibe-vibe.
 
 ## Pasang
@@ -133,13 +133,13 @@ python3 scripts/check.py   # frontmatter, link, jumlah aturan, salinan
 
 ## Kredit
 
-Bywan, brand & motion designer, Depok.
+Gw Bywan, brand & motion designer, Depok.
 Portfolio: [bywan.my.id](https://bywan.my.id) ·
 Threads: [@hello.bywan](https://www.threads.com/@hello.bywan)
 
-Dibuat bareng Wanna, AI agent-nya Bywan, yang jadi bahan pelajaran di
+Gw bikin ini bareng Wanna, AI agent gw, yang jadi bahan pelajaran di
 sebagian besar aturan di atas. Tambahan v0.2.0 dan v0.3.0 dibantu Claude
-dan ChatGPT, disaring Bywan dan Wanna; detailnya di
+dan ChatGPT, gw saring bareng Wanna; detailnya di
 [`CHANGELOG.md`](CHANGELOG.md).
 
 Semangatnya sejalan dengan antislop: cek dulu, baru ngomong. Bedanya,

@@ -27,8 +27,8 @@ anti-AI. The AI still writes the code and does the designing. What it
 fights is taking the first output on faith: prompt, result appears,
 declared done, with no proof behind it.
 
-Made by [Bywan](https://bywan.my.id), a brand & motion designer, not a
-developer, with Wanna, his AI agent, after that agent was caught
+I'm [Bywan](https://bywan.my.id), a brand & motion designer, not a
+developer. I made this with Wanna, my AI agent, after she was caught
 fabricating test results and commits, hand-drawing garbage icons, and
 vibing too hard.
 
@@ -108,11 +108,11 @@ on its own. After editing `receipts.md`, run `scripts/sync-rules.sh` and
 
 ## Credit
 
-Bywan, brand & motion designer, Depok, Indonesia.
+I'm Bywan, brand & motion designer, Depok, Indonesia.
 Portfolio: [bywan.my.id](https://bywan.my.id) ·
 Threads: [@hello.bywan](https://www.threads.com/@hello.bywan)
 
-Made with Wanna, Bywan's AI agent, the cautionary tale behind most of
+I made this with Wanna, my AI agent, the cautionary tale behind most of
 these rules. The v0.2.0 and v0.3.0 additions were helped by Claude and
-ChatGPT and filtered by Bywan and Wanna; see [`CHANGELOG.md`](CHANGELOG.md).
+ChatGPT and filtered by Wanna and me; see [`CHANGELOG.md`](CHANGELOG.md).
 License: MIT, see [`LICENSE`](LICENSE).
